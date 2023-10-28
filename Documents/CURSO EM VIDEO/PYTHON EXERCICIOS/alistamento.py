@@ -11,14 +11,3 @@ if idade >= 18:
 elif idade < 18:
     print(f'Alistamento negado sua idade é {idade} e ainda {idade_atual} anos.' )
 
-
-
-# print(idade_atual)
-
-
-
-
-# print(idade)
-
-
-
